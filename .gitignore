@@ -39,3 +39,15 @@ vite.config.local.*
 # Functions subpackages build artifacts
 functions/**/node_modules/
 functions/**/dist/
+
+# CodeBuddy and tool caches
+.codebuddy/
+.codebuddy/**
+.eslintcache
+.turbo/
+.cache/
+.parcel-cache/
+
+# Hosting platform local folders
+.vercel/
+.netlify/
